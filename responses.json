@@ -1,0 +1,50 @@
+[
+  {
+    "satisfaccion_general": "Muy satisfecho/a",
+    "fecha": "2025-08-21T19:22:45.954Z"
+  },
+  {
+    "satisfaccion_general": "Muy satisfecho/a",
+    "fecha": "2025-08-21T19:23:02.371Z"
+  },
+  {
+    "velocidad": "5",
+    "sabor": "5",
+    "limpieza": "5",
+    "atencion": "5",
+    "valor": "5",
+    "recomendarias": "Sí",
+    "comentarios": "Agregar mas platos a la carta",
+    "fecha": "2025-08-21T19:35:22.123Z"
+  },
+  {
+    "velocidad": "5",
+    "sabor": "5",
+    "limpieza": "5",
+    "atencion": "5",
+    "valor": "5",
+    "recomendarias": "Sí",
+    "comentarios": "Que el lugar sea mas amplio",
+    "fecha": "2025-08-21T20:07:47.692Z"
+  },
+  {
+    "sabor": "Excelente",
+    "tiempo": "Muy rápido",
+    "postre": "Delicioso",
+    "atencion": "Excelente",
+    "valor": "Muy buena",
+    "recomendarias": "Sí",
+    "comentarios": "Agregar otro menú",
+    "fecha": "21/8/2025, 9:25:38 p. m."
+  },
+  {
+    "sabor": "Regular",
+    "tiempo": "Aceptable",
+    "postre": "Normal",
+    "atencion": "Buena",
+    "valor": "Buena",
+    "recomendarias": "Sí",
+    "comentarios": "Poner musica",
+    "fecha": "21/8/2025, 9:36:33 p. m."
+  }
+]
